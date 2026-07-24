@@ -1,0 +1,32 @@
+From: qa.head@metropharmadistributors.com
+To: complaints@yourcompany-pharma.com
+Subject: Customer Complaint - Metformin Hydrochloride API - Batch MFH260712A
+
+Dear QA Team,
+
+We are writing to formally report a quality complaint received from one of our
+downstream customers regarding a recent shipment of Metformin Hydrochloride API.
+
+Product Name: Metformin Hydrochloride API
+Product Strength/Grade: IP/BP
+Batch/Lot Number: MFH260712A
+Manufacturing Date: July 2026
+Expiry Date: June 2028
+Affected Quantity: 50 kg, packed in 2 HDPE drums
+
+Complaint Details:
+Upon receipt and visual inspection at our customer's incoming QC lab, the material
+was found to have visible discoloration (light brown tinge) compared to the reference
+retention sample, along with a faint off-odor. The customer has placed the batch on
+hold and is requesting a formal investigation, root cause analysis, and replacement
+of the affected quantity.
+
+This complaint was reported by our customer, Metro Pharma Distributors, via email
+on the incoming inspection report attached (ref: MPD-INC-2026-0714).
+
+Please initiate a formal QMS investigation and advise on next steps at the earliest,
+as this batch is currently in quarantine and blocking further processing.
+
+Regards,
+QA Head
+Metro Pharma Distributors

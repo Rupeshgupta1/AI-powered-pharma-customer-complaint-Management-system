@@ -1,0 +1,19 @@
+# --- Backend (Python) ---
+backend/venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/routers/__pycache__/
+*.pyc
+backend/.env
+backend/aivoa.db
+backend/server.log
+
+# --- Frontend (Node/React) ---
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# --- OS/Editor junk ---
+.DS_Store
+.vscode/
+*.log
