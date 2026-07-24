@@ -1,5 +1,13 @@
 # AIVOA - Customer Complaint Management System
 
+### 🎥 Demo Video
+
+[![Watch the demo](https://img.youtube.com/vi/82e5FCuhC50/maxresdefault.jpg)](https://youtu.be/82e5FCuhC50)
+
+Click the thumbnail above to watch the full walkthrough — all 3 AI tools, bonus features, and code architecture explained.
+
+
+
 This is my submission for the AIVOA Round 1 Full Stack Developer Assessment - an AI-powered
 customer complaint intake system for pharmaceutical manufacturing (API & FDF products).
 
